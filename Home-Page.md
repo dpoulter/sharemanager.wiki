@@ -12,8 +12,12 @@ The Home page is executed on page _public/index.php_
 The following code will get the stats:
 
 `$momentum_topten = get_momentum_topten(); `
+
 `$value_topten = get_value_topten(); `
+
 `$quality_topten = get_quality_topten(); `
+
 `$overall_topten = get_overall_topten(); `
+
 `$last_update = get_last_update();`
 

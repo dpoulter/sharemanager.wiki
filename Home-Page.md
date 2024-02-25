@@ -33,7 +33,8 @@ The page is then redered with the following page:
 
 * Code logic:
 
-`function get_momentum_topten(){
+`
+function get_momentum_topten(){
 	
 	//Get statistics job date
 	$rows=query("select date(date_sub(max(job_date),INTERVAL 0 DAY)) job_date from jobs where job_name='get_statistics'");
@@ -43,7 +44,9 @@ The page is then redered with the following page:
 	$rows=query("select ss.symbol, ss.name, s.value from statistics s, stock_symbols ss where s.symbol=ss.symbol and indicator='momentum_score' and date=? and ss.exchange=? order by value DESC limit 10",$job_date,$_SESSION["exchange"]);
 	
 	return $rows;
-}`
+}
+
+`
 
 
 

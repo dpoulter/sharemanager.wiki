@@ -31,7 +31,8 @@ The page is then redered with the following page:
 
 * Function part of: includes/share_functions.php
 
-Code logic:
+* Code logic:
+
 `function get_momentum_topten(){
 	
 	//Get statistics job date
